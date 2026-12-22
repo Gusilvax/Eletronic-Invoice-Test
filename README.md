@@ -8,6 +8,13 @@ Este projeto foi desenvolvido com o objetivo de praticar e reforçar conceitos f
 
 O foco principal está na compreensão e memorização de conceitos essenciais para o desenvolvimento de software, incluindo declaração de variáveis, manipulação de arrays e fundamentos da Programação Orientada a Objetos (POO).
 
+## 🌿 Branches
+
+Este repositório tem duas branches:
+
+- **[`Nota-fiscal`](https://github.com/Gusilvax/Eletronic-Invoice-Test/tree/Nota-fiscal):** código Java puro da nota fiscal no console, escrito sem auxílio algum de IA. É a versão feita só com o que eu estava estudando: variáveis, arrays e POO.
+- **[`main`](https://github.com/Gusilvax/Eletronic-Invoice-Test/tree/main):** evolução do projeto com auxílio do Muse, assistente de IA. Nesta branch, um front-end em HTML, CSS e JavaScript foi conectado ao Java por um servidor embutido do próprio JDK, usando somente os dados que já estavam nas classes. Para ver, basta dar RUN no `Main` e abrir `http://localhost:8080` no navegador.
+
 ## 🎯 Objetivos de aprendizagem
 
 Durante o desenvolvimento deste projeto, serão explorados os seguintes conceitos:
