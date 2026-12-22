@@ -36,41 +36,5 @@ public class Invoice {
 
     }
 
-    public String getFullname() {
-        return Fullname;
-    }
-
-    public String getCidade() {
-        return Cidade;
-    }
-
-    public String getCPF() {
-        return CPF;
-    }
-
-    public String getPurshaseNumber() {
-        return PurshaseNumber;
-    }
-
-    public String getIssuedBy() {
-        return IssuedBy;
-    }
-
-    public String getStoreName() {
-        return StoreName;
-    }
-
-    public String getDateIssue() {
-        return DateIssue;
-    }
-
-    public String getPurchaseValue() {
-        return PurchaseValue;
-    }
-
-    public String getTypePaynment() {
-        return TypePaynment;
-    }
-
 
 }
