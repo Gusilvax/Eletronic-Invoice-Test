@@ -4,12 +4,18 @@ public class Shopping {
 
 
 
-    String[] Products = {"Asus VivoBook 15", "Carbon Z1", "Redragon Kumara K552", "Havit H2006D", "AOC Hero 24G2"};
+    private String[] Products = {"Asus VivoBook 15", "Carbon Z1", "Redragon Kumara K552", "Havit H2006D", "AOC Hero 24G2"};
 
-    String Notebook = Products[0];
-    String Mouse = Products[1];
-    String Keyboard = Products[2];
-    String Headset = Products[3];
-    String Monitor = Products[4];
 
+    public String[] getProducts() {
+        return Products;
+    }
+
+    public void showInformation() {
+        System.out.println("Produtos:");
+
+        for (int i = 0; i < Products.length; i++) {
+            System.out.println((i + 1) + ". " + Products[i]);
+        }
+    }
 }
